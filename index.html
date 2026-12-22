@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#102b25">
+  <meta name="description" content="The Christmas Overfossmyth Quiz — a premium family quiz night for Fossella, Smyth and Overalet.">
+  <title>Christmas Overfossmyth Quiz — Fossella, Smyth & Overalet</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='24' fill='%23102b25'/%3E%3Ctext x='50' y='69' text-anchor='middle' font-size='64' fill='%23c8a767'%3E%E2%9C%B3%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-one" aria-hidden="true"></div><div class="ambient ambient-two" aria-hidden="true"></div>
+  <div class="snowfall" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="Christmas Overfossmyth Quiz home"><span class="brand-mark">✳</span><span>FOSSELLA · SMYTH · OVERALET<br><b>FAMILY QUIZ NIGHT</b></span></a>
+    <div class="header-actions"><span class="season-tag"><span></span> CHRISTMAS OVERFOSSMYTH EDITION</span><button class="icon-button" id="fullscreenBtn" aria-label="Toggle presentation mode" title="Presentation mode">⛶</button></div>
+  </header>
+  <div class="light-strand" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  <main id="app" aria-live="polite">
+    <section class="view active" id="homeView">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="gold-line"></span> THE MOST WONDERFUL QUIZ OF THE YEAR</p>
+        <h1>CHRISTMAS<br><em>OVERFOSSMYTH QUIZ</em></h1>
+        <p class="family-lockup">Fossella · Smyth · Overalet</p>
+        <p class="hero-subtitle">One night. Multiple teams.<br>Questionable knowledge.</p>
+        <div class="hero-buttons"><button class="button button-gold" data-action="start">Start Quiz <span>→</span></button><button class="button button-outline" data-action="teams">Set Up Teams</button></div>
+        <div class="home-links"><button class="text-link" data-action="photos">▧ &nbsp; Family Photo Round</button><button class="text-link" data-action="how">↗ &nbsp; How to Play</button></div>
+      </div>
+      <div class="hero-art" aria-label="Festive illustration of a Christmas tree">
+        <div class="art-halo"></div><div class="star star-a">✦</div><div class="star star-b">✧</div><div class="star star-c">✧</div>
+        <div class="tree"><div class="tree-top">✦</div><div class="tree-layer layer-one"></div><div class="tree-layer layer-two"></div><div class="tree-layer layer-three"></div><div class="tree-trunk"></div><i class="ornament ornament-a"></i><i class="ornament ornament-b"></i><i class="ornament ornament-c"></i><i class="ornament ornament-d"></i></div>
+        <div class="art-caption"><span>✦</span> A LITTLE FESTIVE COMPETITION <span>✦</span></div>
+      </div>
+      <div class="hero-footer"><span>9 ROUNDS</span><i></i><span>131 QUESTIONS</span><i></i><span>ONE WINNER</span></div>
+      <aside class="qr-card" id="homeQr"><div class="qr-frame"><img class="qr-image" alt="QR code to open this quiz on a phone"><span class="qr-fallback">↗</span></div><div><b>JOIN THE NIGHT</b><small>Scan to open on your phone</small></div></aside>
+    </section>
+
+    <section class="view" id="teamsView">
+      <div class="page-heading"><p class="eyebrow">LET'S GET EVERYONE TOGETHER</p><h2>Meet the <em>teams.</em></h2><p>Bring together two to six teams. Pick a name and a colour for each.</p></div>
+      <div class="team-editor" id="teamEditor"></div>
+      <div class="team-actions"><button class="button button-outline" id="addTeamBtn">＋ Add a team</button><span class="muted">2–6 teams</span></div>
+      <div class="page-actions"><button class="button button-quiet" data-action="home">← Back</button><button class="button button-gold" data-action="lobby">Team lobby <span>→</span></button></div>
+    </section>
+
+    <section class="view" id="photosView">
+      <div class="page-heading"><p class="eyebrow">THE FAMILY ARCHIVE</p><h2>Photo <em>round.</em></h2><p>11 bundled family photographs are ready. Add exact answers and clues, or replace a bundled question image locally.</p></div>
+      <div class="photo-toolbar"><label class="button button-gold upload-button">＋ Replace photos<input id="photoInput" type="file" accept="image/jpeg,image/png,image/webp" multiple hidden></label><span id="photoCount" class="muted">11 bundled photographs</span><button class="text-link" id="previewPhotosBtn">Preview round ↗</button></div>
+      <div class="photo-grid" id="photoGrid"></div>
+      <div class="page-actions"><button class="button button-quiet" data-action="home">← Back</button><button class="button button-outline" data-action="lobby">Continue to lobby <span>→</span></button></div>
+    </section>
+
+    <section class="view" id="howView">
+      <div class="page-heading"><p class="eyebrow">SIMPLE RULES. BIG BRAGGING RIGHTS.</p><h2>How to <em>play.</em></h2><p>One host, a few teams, and a healthy amount of festive debate.</p></div>
+      <div class="instructions-grid">
+        <article class="instruction-card"><span>01</span><h3>Make your teams</h3><p>Choose between two and six teams. Give yourselves a name and gather round the screen.</p></article>
+        <article class="instruction-card"><span>02</span><h3>Write it down</h3><p>Teams agree an answer and tell the host or write it on paper. No phones needed to play.</p></article>
+        <article class="instruction-card"><span>03</span><h3>One point each</h3><p>Earn one point for each correct answer. The host can award bonus points or adjust scores.</p></article>
+        <article class="instruction-card"><span>04</span><h3>Reveal together</h3><p>The host reveals the answer when everyone is ready. Answers never appear automatically.</p></article>
+        <article class="instruction-card"><span>05</span><h3>Final challenge</h3><p>The last question is a bonus worth up to five points. Choose your wager before the reveal.</p></article>
+        <article class="instruction-card"><span>06</span><h3>Celebrate the winner</h3><p>See the live standings between rounds, then crown the champions on the final results screen.</p></article>
+      </div>
+      <p class="timing-note">Plan for about 130 minutes, including answer discussion and a break between rounds.</p>
+      <div class="page-actions"><button class="button button-quiet" data-action="home">← Back</button><button class="button button-gold" data-action="start">Let's play <span>→</span></button></div>
+    </section>
+
+    <section class="view" id="guestView">
+      <div class="page-heading center"><p class="eyebrow">YOU'RE PART OF THE NIGHT</p><h2>Christmas <em>Overfossmyth Quiz.</em></h2><p>Fossella · Smyth · Overalet<br>One night. Multiple teams. Questionable knowledge.</p></div>
+      <div class="guest-panel"><span class="eyebrow">TONIGHT'S TEAMS</span><div id="guestTeams" class="guest-team-list"></div><div class="guest-current"><span class="eyebrow">CURRENT ROUND</span><b id="guestRound">Getting ready…</b></div><h3>How to join in</h3><p>Gather with your team, agree your answers and tell the host or write them down. The host will reveal the answers and update the scores between questions.</p><small>This page is a companion to the host's screen. No account or app needed.</small></div>
+    </section>
+
+    <section class="view" id="lobbyView">
+      <div class="page-heading compact"><p class="eyebrow">THE LINE-UP IS IN</p><h2>Ready, <em>players?</em></h2><p>Say hello to tonight's contenders.</p></div>
+      <div class="lobby-layout"><div class="lobby-team-grid" id="lobbyTeams"></div><aside class="lobby-aside"><div class="qr-card lobby-qr"><div class="qr-frame"><img class="qr-image" alt="QR code to open this quiz on a phone"><span class="qr-fallback">↗</span></div><div><b>SCAN TO OPEN</b><small>Same quiz, on your phone</small></div></div><div class="rounds-preview"><span class="eyebrow">TONIGHT'S LINE-UP</span><div id="roundList"></div></div></aside></div>
+      <div class="page-actions"><button class="button button-quiet" data-action="teams">← Edit teams</button><button class="button button-gold" data-action="begin">Start round one <span>→</span></button></div>
+    </section>
+
+    <section class="view quiz-view" id="quizView">
+      <div class="quiz-topline"><div><span class="live-dot"></span><span id="quizRoundLabel">ROUND 1</span><b id="quizRoundName">GENERAL KNOWLEDGE</b></div><div class="quiz-top-actions"><span id="pauseStatus" class="pause-label"></span><button class="text-link" id="pauseBtn">Ⅱ &nbsp; Pause</button><button class="text-link" id="leaderboardBtn">♛ &nbsp; Scores</button></div></div>
+      <div class="progress-track"><div id="progressBar"></div></div>
+      <div class="quiz-main">
+        <div class="question-column"><div class="question-meta"><span id="questionCounter">QUESTION 01 / 131</span><span id="difficultyBadge">MEDIUM</span></div><div class="question-card" id="questionCard"></div><div class="answer-reveal hidden" id="answerReveal"></div><div class="quiz-controls"><button class="button button-quiet" id="prevQuestionBtn">← Previous</button><div class="control-primary"><button class="button button-outline" id="revealBtn">Reveal answer</button><button class="button button-gold" id="nextQuestionBtn">Next question <span>→</span></button></div></div><div class="skip-controls"><div class="skip-left"><button class="text-link" id="skipQuestionBtn">Skip question ↗</button><button class="text-link" id="skipRoundBtn">Skip round ↗</button></div><button class="text-link finish-link" id="finishEarlyBtn">Finish quiz</button></div><div class="round-end-actions hidden" id="roundEndActions"><button class="button button-outline" id="enterRoundScoresBtn">Enter team scores</button><button class="button button-outline" id="showScoresBtn">View leaderboard</button><button class="button button-gold" id="nextRoundBtn">Start next round →</button></div></div>
+        <aside class="score-sidebar"><div class="score-head"><span>LIVE SCORES</span><b>♛</b></div><div id="liveScores"></div><button class="text-link adjust-link" id="adjustScoreBtn">＋ Adjust a score</button><div class="host-tip"><span>HOST NOTE</span><p>Answers stay under wraps until you reveal them. Keep the suspense alive.</p></div></aside>
+      </div>
+    </section>
+
+    <section class="view" id="leaderboardView">
+      <div class="page-heading center"><p class="eyebrow">THE CURRENT STATE OF PLAY</p><h2>Leaderboard<em>.</em></h2><p id="leaderboardSub">Every point counts.</p></div>
+      <div class="leaderboard-list" id="leaderboardList"></div>
+      <div class="page-actions centered"><button class="button button-quiet" id="backToQuizBtn">← Back to quiz</button><button class="button button-gold" id="continueQuizBtn">Continue <span>→</span></button></div>
+    </section>
+
+    <section class="view" id="resultsView">
+      <div class="confetti" aria-hidden="true"></div><div class="page-heading center results-heading"><p class="eyebrow">THE NIGHT BELONGS TO</p><div class="winner-crown">♛</div><h2 id="winnerName">Team name</h2><p id="winnerCaption">Tonight's Christmas quiz champions.</p></div>
+      <div class="leaderboard-list final-list" id="finalResultsList"></div>
+      <div class="page-actions centered"><button class="button button-outline" data-action="home">Back to home</button><button class="button button-gold" id="resetQuizBtn">Reset quiz ↻</button></div>
+    </section>
+  </main>
+  <footer class="site-footer"><span>MADE FOR THE FAMILY TABLE</span><span>✦ &nbsp; MERRY QUIZZING &nbsp; ✦</span><button id="resetLink">Reset quiz</button></footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <div class="modal-backdrop hidden" id="modalBackdrop"><section class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle"></section></div>
+  <script src="questions.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
