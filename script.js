@@ -269,7 +269,11 @@
       }
       if (state.revealed && question.revealImage) visualMarkup += '<p class="visual-caption">Reveal photograph</p>';
     } else if (question.type === 'picture') {
-      visualMarkup = `<div class="picture-visual" role="img" aria-label="${escapeHtml(question.visualLabel)}">${question.visual}</div><p class="visual-caption">${escapeHtml(question.visualLabel)}</p>`;
+      if (question.flag) {
+        visualMarkup = `<div class="flag-visual"><img src="${question.flag}" alt="${escapeHtml(question.visualLabel)}"></div><p class="visual-caption">${escapeHtml(question.visualLabel)}</p>`;
+      } else {
+        visualMarkup = `<div class="picture-visual" role="img" aria-label="${escapeHtml(question.visualLabel)}">${question.visual}</div><p class="visual-caption">${escapeHtml(question.visualLabel)}</p>`;
+      }
     }
     const optionMarkup = options?.length ? `<div class="question-options">${options.map((option, i) => `<div class="option" data-option="${escapeHtml(option)}"><b>${String.fromCharCode(65 + i)}</b>${escapeHtml(option)}</div>`).join('')}</div>` : '';
     $('#questionCard').innerHTML = `${visualMarkup}<p class="question-text">${escapeHtml(questionText)}</p>${round.subtitle && questionIndex === 0 ? `<p class="question-subtitle">${escapeHtml(round.subtitle)}</p>` : ''}${optionMarkup}`;
