@@ -504,7 +504,7 @@
   }
 
   function isPerQuestionRevealRound(round) {
-    return Boolean(round?.familyPhotoRound || round?.title === 'Picture Round');
+    return Boolean(round?.familyPhotoRound || round?.title === 'Picture Round' || round?.title === 'Flag Round');
   }
 
   function openRoundAnswerSheet() {

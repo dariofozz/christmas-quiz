@@ -1,6 +1,6 @@
 # Christmas Overfossmyth Quiz
 
-A premium, static Christmas quiz for Fossella, Smyth and Overalet. The quiz contains nine rounds and 131 questions: eight rounds of 15 questions and an 11-picture Family Photo Round.
+A premium, static Christmas quiz for Fossella, Smyth and Overalet. The quiz contains ten rounds and 146 questions: eight rounds of 15 questions, an 11-picture Family Photo Round, and a 15-question Flag Round.
 
 ## Run locally
 
@@ -30,7 +30,7 @@ No build command or GitHub Actions workflow is required; npm dependencies are on
 
 ## Editing the questions
 
-Edit `questions.js`. It contains nine rounds: eight rounds with 15 medium-or-challenging questions and an 11-photo Family Photo Round. The 11 question images and their optional reveal images are served from `assets/family-photos` for reliable GitHub Pages compatibility.
+Edit `questions.js`. It contains ten rounds: eight rounds with 15 medium-or-challenging questions, an 11-photo Family Photo Round, and a Flag Round with 15 questions. The 11 question images and their optional reveal images are served from `assets/family-photos` for reliable GitHub Pages compatibility.
 
 ## Browser and storage notes
 

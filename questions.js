@@ -65,6 +65,28 @@ const quizRounds = [
     ]
   },
   {
+    title:"Flag Round",
+    subtitle:"Colours · symbols · heraldry · difficult identification",
+    icon:"⚑",
+    questions:[
+      { type:"picture", visual:"🇨🇭", visualLabel:"The Swiss flag", question:"Which European country has this square flag featuring a white cross?", answer:"Switzerland", explanation:"Switzerland is one of only two sovereign states whose flag is square.", difficulty:"medium" },
+      { type:"picture", visual:"🇳🇵", visualLabel:"The Nepali flag", question:"Which country has the world's only national flag made of two stacked triangular pennants?", answer:"Nepal", explanation:"Nepal's unusual double-pennant flag is not rectangular or square.", difficulty:"medium" },
+      { type:"picture", visual:"🇲🇿", visualLabel:"The Mozambican flag", question:"Which country displays an open book and an AK-47 on its national flag?", answer:"Mozambique", explanation:"The symbols represent education, defence and the country's liberation struggle.", difficulty:"challenging" },
+      { type:"picture", visual:"🇿🇦", visualLabel:"The South African flag", question:"Which country adopted this 'Y' shaped national flag in 1994?", answer:"South Africa", explanation:"The converging Y shape is commonly interpreted as unity of diverse elements.", difficulty:"medium" },
+      { type:"picture", visual:"🇧🇹", visualLabel:"The Bhutanese flag", question:"Which Himalayan kingdom has a dragon holding jewels on its national flag?", answer:"Bhutan", explanation:"The dragon is Druk, the Thunder Dragon from Bhutanese mythology.", difficulty:"medium" },
+      { type:"picture", visual:"🇦🇱", visualLabel:"The Albanian flag", question:"Which Balkan country features a silhouetted double-headed eagle?", answer:"Albania", explanation:"The double-headed eagle comes from the Kastrioti family and Byzantine heraldry.", difficulty:"medium" },
+      { type:"picture", visual:"🇸🇨", visualLabel:"The Seychelles flag", question:"Which island nation has this distinctive flag of five diagonal coloured bands?", answer:"Seychelles", explanation:"The bands extend from the centre towards each corner.", difficulty:"medium" },
+      { type:"picture", visual:"🇱🇰", visualLabel:"The Sri Lankan flag", question:"Which country features a golden lion holding a sword beside a maroon field?", answer:"Sri Lanka", explanation:"The lion is a national symbol and appears on Sri Lanka's Sinhalese heraldry.", difficulty:"medium" },
+      { type:"picture", visual:"🇧🇧", visualLabel:"The Barbadian flag", question:"Which Caribbean country uses a broken trident on its national flag?", answer:"Barbados", explanation:"The broken trident represents independence from British rule.", difficulty:"medium" },
+      { type:"picture", visual:"🇲🇩", visualLabel:"The Moldovan flag", question:"Which country has an eagle holding a shield featuring an aurochs head?", answer:"Moldova", explanation:"The eagle and shield form Moldova's central coat of arms.", difficulty:"challenging" },
+      { type:"picture", visual:"🇰🇿", visualLabel:"The Kazakh flag", question:"Which central Asian country has a golden eagle beneath a rising sun on a blue field?", answer:"Kazakhstan", explanation:"The eagle is shown in flight beneath a 32-ray sun.", difficulty:"medium" },
+      { type:"picture", visual:"🇩🇲", visualLabel:"The Dominican flag", question:"Which Caribbean country features a green and purple Sisserou parrot?", answer:"Dominica", explanation:"The Sisserou parrot is an endangered national symbol of Dominica.", difficulty:"challenging" },
+      { type:"picture", visual:"🇻🇺", visualLabel:"The Vanuatuan flag", question:"Which Pacific island nation includes a yellow Y-shaped motif and boar's tusk?", answer:"Vanuatu", explanation:"The Vanuatuan emblem includes a boar's tusk and crossed namele leaves.", difficulty:"challenging" },
+      { type:"picture", visual:"🇦🇪", visualLabel:"The United Arab Emirates flag", question:"Which federation has one red vertical bar and three horizontal coloured bands?", answer:"United Arab Emirates", explanation:"The Emirati flag uses green, white and black horizontal bands beside red.", difficulty:"medium" },
+      { type:"picture", visual:"🇰🇷", visualLabel:"The South Korean flag", question:"Which country's flag combines a central taegeuk with four black trigrams?", answer:"South Korea", explanation:"The trigrams represent natural elements and philosophical concepts.", difficulty:"medium" }
+    ]
+  },
+  {
     title:"Growing Up in the 2010s",
     subtitle:"2012–2022 · music, screens and the internet",
     icon:"▣",
